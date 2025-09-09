@@ -1,0 +1,297 @@
+{
+  "meta": {
+    "brand": "Mercado Pago",
+    "defaultLocale": "es-AR",
+    "tnaExample": "37,3% TNA (ejemplo)"
+  },
+  "nav": {
+    "forYou": "Para ti",
+    "forBusiness": "Para tu negocio",
+    "signup": "Regístrate",
+    "aria": {
+      "openMenu": "Abrir menú de navegación",
+      "closeMenu": "Cerrar menú de navegación"
+    }
+  },
+  "cta": {
+    "primary": "Abrir cuenta gratis",
+    "secondary": "Conocer más",
+    "learnMore": "Ver detalles",
+    "getStarted": "Empezar ahora"
+  },
+  "hero": {
+    "title": "Mercado Pago, tu banco para todo",
+    "subtitle": "Una sola cuenta para enviar, cobrar, invertir y pagar donde quieras.",
+    "cta": "Abrir cuenta gratis",
+    "imageAlt": "Persona sonriente sosteniendo su teléfono con la app abierta"
+  },
+  "features": {
+    "id": "features",
+    "title": "Todo lo que podés hacer con tu cuenta",
+    "description": "Mové tu dinero de forma simple y segura, cuando lo necesites.",
+    "cta": "Ver todos los productos",
+    "items": [
+      {
+        "id": "cuenta-digital",
+        "icon": "wallet",
+        "title": "Cuenta digital",
+        "description": "Abrí tu cuenta en minutos y gestioná tu dinero desde el celular.",
+        "cta": "Cómo funciona"
+      },
+      {
+        "id": "rendimientos",
+        "icon": "trending-up",
+        "title": "Rendimientos",
+        "description": "Invertí desde montos bajos y mirá tus rendimientos a diario.",
+        "cta": "Ver rendimientos"
+      },
+      {
+        "id": "transferencias",
+        "icon": "send",
+        "title": "Transferencias",
+        "description": "Enviá y recibí dinero gratis a contactos o cuentas bancarias.",
+        "cta": "Transferir ahora"
+      },
+      {
+        "id": "retiro-efectivo",
+        "icon": "banknote",
+        "title": "Retiro de efectivo",
+        "description": "Retirá en puntos habilitados sin tarjeta física.",
+        "cta": "Dónde retirar"
+      },
+      {
+        "id": "pago-servicios",
+        "icon": "receipt",
+        "title": "Pago de servicios",
+        "description": "Pagá tus facturas y recargas en segundos, con recordatorios.",
+        "cta": "Pagar servicios"
+      },
+      {
+        "id": "linea-credito",
+        "icon": "credit-card",
+        "title": "Línea de crédito",
+        "description": "Accedé a cuotas y préstamos según tu perfil.",
+        "cta": "Consultar opciones"
+      },
+      {
+        "id": "seguros-garantias",
+        "icon": "shield",
+        "title": "Seguros y garantías",
+        "description": "Protegé tus compras y dispositivos con coberturas flexibles.",
+        "cta": "Ver coberturas"
+      },
+      {
+        "id": "faq",
+        "icon": "help-circle",
+        "title": "Preguntas frecuentes",
+        "description": "Resolvemos tus dudas más comunes, paso a paso.",
+        "cta": "Ir a FAQ"
+      }
+    ]
+  },
+  "intro": {
+    "id": "intro",
+    "title": "TU DINERO SIEMPRE DISPONIBLE MIENTRAS RINDE",
+    "description": "Usá tu dinero cuando quieras, sin perder de vista su crecimiento.",
+    "cta": "Empezar ahora",
+    "cards": [
+      {
+        "title": "Rendimientos diarios",
+        "description": "Invertí a través de tu cuenta y generá rendimientos diarios al {{tna}}.",
+        "imageAlt": "Tarjeta que muestra un gráfico de rendimiento",
+        "cta": "Empezar a invertir"
+      },
+      {
+        "title": "Transferencias gratis",
+        "description": "Enviá dinero sin costo a contactos, cuentas bancarias o billeteras.",
+        "imageAlt": "Tarjeta con ícono de envío de dinero",
+        "cta": "Transferir ahora"
+      },
+      {
+        "title": "Préstamos disponibles",
+        "description": "Usá Cuotas sin Tarjeta y pedí préstamos según tu perfil.",
+        "imageAlt": "Tarjeta con calendario y cuotas",
+        "cta": "Ver opciones"
+      },
+      {
+        "title": "Pagá con QR u online",
+        "description": "Escaneá y pagá con QR o comprá online con descuentos, sin efectivo.",
+        "imageAlt": "Tarjeta con código QR estilizado",
+        "cta": "Cómo pagar"
+      }
+    ]
+  },
+  "products": {
+    "id": "productos",
+    "title": "Más sobre nuestros productos",
+    "description": "Elegí un producto y conocé sus beneficios en pocos pasos.",
+    "blocks": [
+      {
+        "id": "cuenta-digital",
+        "title": "Cuenta digital",
+        "bullets": [
+          "Apertura 100% online en minutos.",
+          "Sin costos de mantenimiento mensuales."
+        ],
+        "cta": "Abrir cuenta",
+        "imageAlt": "Pantalla de app mostrando saldo y movimientos"
+      },
+      {
+        "id": "rendimientos",
+        "title": "Rendimientos",
+        "bullets": [
+          "Empezá a invertir con montos bajos.",
+          "Retirá tu dinero cuando lo necesites."
+        ],
+        "cta": "Ver rendimientos",
+        "imageAlt": "Representación simple de un gráfico en crecimiento"
+      },
+      {
+        "id": "transferencias",
+        "title": "Transferencias",
+        "bullets": [
+          "A contactos, CVU, CBU o billeteras virtuales.",
+          "Confirmaciones instantáneas y notificaciones."
+        ],
+        "cta": "Transferir",
+        "imageAlt": "Ilustración de envío de dinero entre dos usuarios"
+      },
+      {
+        "id": "retiro-efectivo",
+        "title": "Retiro de efectivo",
+        "bullets": [
+          "Retirá sin tarjeta en puntos habilitados.",
+          "Generá un código y usalo en el comercio."
+        ],
+        "cta": "Ver puntos cercanos",
+        "imageAlt": "Ilustración de retiro de efectivo en un comercio"
+      },
+      {
+        "id": "pago-servicios",
+        "title": "Pago de servicios",
+        "bullets": [
+          "Pagá facturas y recargas en segundos.",
+          "Activá recordatorios y evitá vencimientos."
+        ],
+        "cta": "Pagar servicios",
+        "imageAlt": "Comprobante de pago con sello de pagado"
+      },
+      {
+        "id": "linea-credito",
+        "title": "Línea de crédito",
+        "bullets": [
+          "Accedé a cuotas sin tarjeta según condiciones.",
+          "Simulá montos y plazos antes de solicitar."
+        ],
+        "cta": "Simular crédito",
+        "imageAlt": "Tarjeta que muestra un monto y un plan de pagos"
+      },
+      {
+        "id": "tarjeta-prepaga",
+        "title": "Tarjeta prepaga Mastercard",
+        "bullets": [
+          "Comprá online y en comercios físicos.",
+          "Controlá tus gastos desde la app."
+        ],
+        "cta": "Pedir tarjeta",
+        "imageAlt": "Tarjeta prepaga genérica sobre fondo neutro"
+      },
+      {
+        "id": "meli-plus",
+        "title": "Meli+",
+        "bullets": [
+          "Beneficios y descuentos en todo el ecosistema.",
+          "Integración con compras y envíos."
+        ],
+        "cta": "Conocer Meli+",
+        "imageAlt": "Ícono de estrella representando beneficios premium"
+      },
+      {
+        "id": "seguros-garantias",
+        "title": "Seguros y garantías",
+        "bullets": [
+          "Protección para compras y dispositivos.",
+          "Gestión simple de reclamos desde la app."
+        ],
+        "cta": "Ver seguros",
+        "imageAlt": "Escudo representando protección"
+      }
+    ]
+  },
+  "reviews": {
+    "id": "reviews",
+    "title": "Lo que dicen nuestros usuarios",
+    "description": "Experiencias reales que nos inspiran a mejorar cada día.",
+    "items": [
+      {
+        "name": "Ana G.",
+        "role": "Vendedora independiente",
+        "comment": "Pude cobrar a mis clientes al instante y llevar el control desde el celular.",
+        "imageAlt": "Foto de perfil de Ana"
+      },
+      {
+        "name": "Martín R.",
+        "role": "Estudiante",
+        "comment": "Las transferencias son rápidas y los recordatorios me salvan de pagar tarde.",
+        "imageAlt": "Foto de perfil de Martín"
+      },
+      {
+        "name": "Laura S.",
+        "role": "Emprendedora",
+        "comment": "Empecé a invertir de a poco y veo el progreso día a día.",
+        "imageAlt": "Foto de perfil de Laura"
+      }
+    ],
+    "cta": "Ver más testimonios"
+  },
+  "faq": {
+    "id": "faq",
+    "title": "Preguntas frecuentes",
+    "description": "Encontrá respuestas rápidas sobre tu cuenta y operaciones.",
+    "items": [
+      {
+        "q": "¿Cómo abro mi cuenta?",
+        "a": "Descargá la app o registrate desde la web, completá tus datos y validá tu identidad. El proceso lleva minutos."
+      },
+      {
+        "q": "¿Tiene costo de mantenimiento?",
+        "a": "Podés abrir y usar tu cuenta sin costo de mantenimiento mensual. Pueden aplicar cargos por servicios específicos."
+      },
+      {
+        "q": "¿Cómo funcionan los rendimientos?",
+        "a": "Podés invertir dentro de la app y ver tus rendimientos diariamente. La tasa puede variar según condiciones del mercado."
+      },
+      {
+        "q": "¿Las transferencias son gratis?",
+        "a": "Sí, las transferencias entre usuarios y a cuentas bancarias adheridas no tienen costo. Podrían aplicar límites o condiciones."
+      },
+      {
+        "q": "¿Qué necesito para pedir un préstamo?",
+        "a": "La disponibilidad depende de una evaluación interna. Podés simular montos y plazos antes de solicitar."
+      },
+      {
+        "q": "¿Cómo pago servicios?",
+        "a": "Buscá el servicio, ingresá tu identificación de pago y confirmá. Podés guardar comprobantes y activar recordatorios."
+      },
+      {
+        "q": "¿Qué coberturas ofrecen los seguros?",
+        "a": "Hay planes para compras y dispositivos. Revisá términos, exclusiones y períodos de carencia antes de contratar."
+      }
+    ],
+    "cta": "Ver todas las preguntas",
+    "disclaimer": "La información es ilustrativa y puede variar según tu perfil y normativa vigente en Argentina. Tasas y condiciones sujetas a cambios."
+  },
+  "footer": {
+    "legal": "© {{year}} Mercado Pago. Todos los derechos reservados.",
+    "links": [
+      { "label": "Términos y condiciones", "href": "/terminos" },
+      { "label": "Privacidad", "href": "/privacidad" },
+      { "label": "Ayuda", "href": "/ayuda" }
+    ]
+  },
+  "accessibility": {
+    "skipToContent": "Saltar al contenido principal",
+    "sectionNavLabel": "Navegación por secciones",
+    "carouselAria": "Carrusel de elementos, usá las flechas para navegar"
+  }
+}

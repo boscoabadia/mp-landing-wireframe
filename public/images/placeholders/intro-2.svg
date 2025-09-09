@@ -1,0 +1,14 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="300" height="200" fill="#f9fafb"/>
+  <circle cx="100" cy="100" r="30" fill="#e5e7eb"/>
+  <circle cx="200" cy="100" r="30" fill="#e5e7eb"/>
+  <path d="M130 100 L170 100" stroke="#0ea5e9" stroke-width="4" marker-end="url(#arrowhead)"/>
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#0ea5e9"/>
+    </marker>
+  </defs>
+  <text x="100" y="150" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="12">Usuario A</text>
+  <text x="200" y="150" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="12">Usuario B</text>
+  <text x="150" y="180" text-anchor="middle" fill="#6b7280" font-family="Arial, sans-serif" font-size="12">Transferencia de dinero</text>
+</svg>
